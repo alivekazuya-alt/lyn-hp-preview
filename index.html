@@ -41,7 +41,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 .hero{position:relative;height:min(86vh,760px);min-height:520px;overflow:hidden}
 .hero img{position:absolute;inset:0}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(238,235,229,.86) 0%,rgba(238,235,229,.7) 34%,rgba(238,235,229,0) 62%)}
-.hero img{object-position:60% 45%}
+.hero img{object-position:70% 100%}
 .hero-copy{position:absolute;left:var(--pad);bottom:16%;z-index:2;max-width:640px;padding-left:clamp(0px,4vw,60px)}
 .hero h1{font-family:var(--en);font-weight:300;font-size:clamp(2.6rem,6.4vw,5.2rem);line-height:1.12;letter-spacing:.01em;color:#3a3632}
 .hero p{margin-top:28px;font-size:.92rem;line-height:2.1;letter-spacing:.18em;color:#4d4842}
@@ -147,8 +147,8 @@ br.sp{display:none}
   .head{grid-template-columns:1fr;justify-items:center;height:60px}
   html{scroll-padding-top:60px}
   .hero{height:78vh}
-  .hero img{object-position:30% 75%}
-  .hero::after{background:linear-gradient(0deg,rgba(238,235,229,.92) 0%,rgba(238,235,229,.55) 32%,rgba(238,235,229,0) 60%)}
+  .hero img{object-position:100% 0%}
+  .hero::after{background:linear-gradient(0deg,rgba(238,235,229,.94) 0%,rgba(238,235,229,.8) 36%,rgba(238,235,229,0) 62%)}
   .hero-copy{bottom:12%;padding-left:0}
   .hero .vert{display:none}
   .band{flex-direction:column;gap:4px;font-size:.7rem}
@@ -186,7 +186,7 @@ br.sp{display:none}
 
 <main id="top">
   <div class="hero">
-    <img src="img/hero.jpg" alt="">
+    <picture><source media="(max-width:900px)" srcset="img/hero-sp.jpg"><img src="img/hero.jpg" alt="LYNの脱毛機と施術ベッド"></picture>
     <div class="hero-copy">
       <h1>Your skin,<br>quietly refined.</h1>
       <p>姫路駅から歩いて通える、<br>脱毛とエステのサロン</p>
