@@ -76,6 +76,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid #bdb6ab;padding:10px 22px;font-family:var(--en);font-size:.95rem;color:var(--ink);background:transparent;transition:.25s}
 .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mrow .ph{aspect-ratio:2.15/1}
+.price{list-style:none;margin-top:18px;max-width:440px;border-top:1px solid var(--line)}
+.price li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.84rem;letter-spacing:.06em}
+.price li.ph-h{font-size:.72rem;color:var(--sub);letter-spacing:.14em}
+.price s{color:var(--sub);font-size:.76rem}
+.price b{font-weight:500;font-size:.98rem;color:var(--ink,#3a3632)}
+.hero .trial{margin-top:18px;display:inline-block;font-size:.86rem;letter-spacing:.12em;color:#3a3632;border-top:1px solid #3a3632;border-bottom:1px solid #3a3632;padding:8px 2px}
+.hero .trial b{font-weight:500;font-size:1.05rem}
 
 /* Payment */
 .pay{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,100px);align-items:center}
@@ -172,7 +179,7 @@ br.sp{display:none}
 </head>
 <body>
 
-<div class="draft">これはホームページの見本（G案）です。ヘッドスパの写真・お客様の声・一部の料金は仮のものです。</div>
+<div class="draft">これはホームページの見本（G案）です。ヘッドスパの写真とお客様の声は仮のものです。料金は、ミニモに載っている初回の金額です。</div>
 
 <header>
   <div class="wrap head">
@@ -190,6 +197,7 @@ br.sp{display:none}
     <div class="hero-copy">
       <h1>Your skin,<br>quietly refined.</h1>
       <p>姫路駅から歩いて通える、<br>脱毛とエステのサロン</p>
+      <a class="trial" href="#menu">初回 ヒゲ脱毛 <b>3,980円</b>／全身脱毛 <b>6,980円</b>〜</a>
     </div>
     <div class="vert">HIMEJI / BEAUTY SALON</div>
   </div>
@@ -211,7 +219,7 @@ br.sp{display:none}
     <div class="wrap">
       <div class="three-head fade"><h2>LYNが大切にする3つのこと</h2><span class="label" style="font-size:.95rem">A comfortable place to return to.</span></div>
       <div class="three">
-        <div class="item fade"><div class="dot"></div><div class="no">01</div><h3>通いやすさ</h3><p>初回はお試しの価格から</p>
+        <div class="item fade"><div class="dot"></div><div class="no">01</div><h3>通いやすさ</h3><p>初回はお試しの価格から（ヒゲ脱毛 3,980円）</p>
           <div class="ph"><img src="img/p01.jpg" alt="" loading="lazy"></div></div>
         <div class="item fade"><div class="dot"></div><div class="no">02</div><h3>確かな機械</h3><p>某有名サロンで使用されているものと同じ機械</p>
           <div class="ph"><img src="img/p02.jpg" alt="" loading="lazy"></div></div>
@@ -225,13 +233,13 @@ br.sp{display:none}
     <div class="wrap">
       <div class="label fade">( Menu )</div>
       <div class="menu-list">
-        <div class="mrow fade"><div class="cat">Hair Removal</div><div><h3>脱毛</h3><p>全身・ヒゲ・顔・VIO／6歳から受けられるキッズ脱毛</p><p>ヒゲ脱毛 お試し 3,980円（税込）</p></div><a class="btn" href="#menu">Menu →</a>
+        <div class="mrow fade"><div class="cat">Hair Removal</div><div><h3>脱毛</h3><p>全身・ヒゲ・顔・VIO／6歳から受けられるキッズ脱毛</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>ヒゲ脱毛</span><span><s>11,000円</s> → <b>3,980円</b></span></li><li><span>全身脱毛（女性）</span><span><b>6,980円</b></span></li><li><span>全身脱毛（男性）</span><span><b>7,980円</b></span></li><li><span>選べる部位 1か所</span><span><b>1,980円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="img/m-hair.jpg" alt="" loading="lazy"></div></div>
-        <div class="mrow fade"><div class="cat">Facial</div><div><h3>フェイシャル</h3><p>肌の状態に合わせたケア</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
+        <div class="mrow fade"><div class="cat">Facial</div><div><h3>フェイシャル</h3><p>肌の状態に合わせたケア</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>フェイシャルエステ</span><span><s>9,900円</s> → <b>3,980円</b></span></li><li><span>BBL光フェイシャル</span><span><s>9,900円</s> → <b>3,980円</b></span></li><li><span>美容液 毛穴洗浄</span><span><s>7,700円</s> → <b>2,980円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="img/m-facial.jpg" alt="" loading="lazy"></div></div>
-        <div class="mrow fade"><div class="cat">Body</div><div><h3>痩身・ボディ</h3><p>からだを整えるケア</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
+        <div class="mrow fade"><div class="cat">Body</div><div><h3>痩身・ボディ</h3><p>からだを整えるケア</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>ボディ引き締め（お腹・脚）</span><span><s>14,980円</s> → <b>7,980円</b></span></li><li><span>痩身エステ（ブライダル）</span><span><b>9,800円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="img/m-body.jpg" alt="" loading="lazy"></div></div>
-        <div class="mrow fade"><div class="cat">Head Spa</div><div><h3>ヘッドスパ</h3><p>静かなリラクゼーション</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
+        <div class="mrow fade"><div class="cat">Head Spa</div><div><h3>ヘッドスパ</h3><p>静かなリラクゼーション</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>ドライヘッドマッサージ</span><span><b>3,300円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="https://images.pexels.com/photos/23349902/pexels-photo-23349902.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
       </div>
     </div>
