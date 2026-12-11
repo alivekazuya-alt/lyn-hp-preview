@@ -39,8 +39,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 
 /* 最初の画面 */
 .hero{position:relative;height:min(86vh,760px);min-height:520px;overflow:hidden}
-.hero img{position:absolute;inset:0;object-position:center 40%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(238,235,229,.35),rgba(238,235,229,0) 60%)}
+.hero img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(238,235,229,.86) 0%,rgba(238,235,229,.7) 34%,rgba(238,235,229,0) 62%)}
+.hero img{object-position:60% 45%}
 .hero-copy{position:absolute;left:var(--pad);bottom:16%;z-index:2;max-width:640px;padding-left:clamp(0px,4vw,60px)}
 .hero h1{font-family:var(--en);font-weight:300;font-size:clamp(2.6rem,6.4vw,5.2rem);line-height:1.12;letter-spacing:.01em;color:#3a3632}
 .hero p{margin-top:28px;font-size:.92rem;line-height:2.1;letter-spacing:.18em;color:#4d4842}
@@ -50,6 +51,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 /* Concept */
 .concept{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,8vw,120px);align-items:center}
 .concept .ph{aspect-ratio:1/1}
+.concept .ph img{object-position:60% center}
 .concept h2{font-weight:400;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.9;letter-spacing:.22em;margin:36px 0 40px}
 .concept p{font-size:.9rem;color:var(--sub);letter-spacing:.14em}
 .concept p+p{margin-top:36px;font-size:.8rem}
@@ -76,9 +78,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 .mrow .ph{aspect-ratio:2.15/1}
 
 /* Payment */
-.pay{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,7vw,100px);align-items:center}
+.pay{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,100px);align-items:center}
 .pay h2{font-weight:400;font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:2;letter-spacing:.2em;margin:30px 0 26px}
-.pay .ph{aspect-ratio:1.27/1}
+.pay .ph{aspect-ratio:4/5}
 
 /* Voice */
 .voice{background:var(--bg2)}
@@ -107,6 +109,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 .access dt,.access dd{padding:20px 0;border-bottom:1px solid var(--line);font-size:.84rem}
 .access dt{color:var(--sub)}
 .access dd a{border-bottom:1px solid #9c958b}
+.bldg{margin-top:32px;aspect-ratio:4/3}
+.bldg img{object-position:center 70%}
 .map{position:relative;aspect-ratio:1.5/1;background:#ddd7cf;overflow:hidden}
 .map iframe{width:100%;height:100%;border:0;filter:grayscale(1) sepia(.15) contrast(.9) opacity(.88)}
 .map .card{position:absolute;left:28px;bottom:28px;background:rgba(238,235,229,.96);padding:20px 26px;font-size:.78rem}
@@ -114,8 +118,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 
 /* Reserve */
 .reserve{position:relative;padding:0;height:min(64vh,560px);min-height:400px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.reserve img{position:absolute;inset:0;filter:grayscale(.6) brightness(1.08)}
-.reserve::after{content:"";position:absolute;inset:0;background:rgba(238,235,229,.42)}
+.reserve img{position:absolute;inset:0;filter:grayscale(1) brightness(1.1) blur(1.5px)}
+.reserve::after{content:"";position:absolute;inset:0;background:rgba(238,235,229,.66)}
 .reserve .in{position:relative;z-index:2;padding:0 20px}
 .reserve h2{font-weight:400;font-size:clamp(1.25rem,2.4vw,1.85rem);letter-spacing:.26em;margin:20px 0 40px}
 .reserve .btns{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
@@ -143,7 +147,7 @@ br.sp{display:none}
   .head{grid-template-columns:1fr;justify-items:center;height:60px}
   html{scroll-padding-top:60px}
   .hero{height:78vh}
-  .hero img{object-position:58% 12%}
+  .hero img{object-position:30% 75%}
   .hero::after{background:linear-gradient(0deg,rgba(238,235,229,.92) 0%,rgba(238,235,229,.55) 32%,rgba(238,235,229,0) 60%)}
   .hero-copy{bottom:12%;padding-left:0}
   .hero .vert{display:none}
@@ -168,7 +172,7 @@ br.sp{display:none}
 </head>
 <body>
 
-<div class="draft">これはホームページの見本（G案）です。写真・お客様の声・一部の料金は仮のものです。</div>
+<div class="draft">これはホームページの見本（G案）です。ヘッドスパの写真・お客様の声・一部の料金は仮のものです。</div>
 
 <header>
   <div class="wrap head">
@@ -176,13 +180,13 @@ br.sp{display:none}
       <a href="#top">Top</a><a href="#concept">Concept</a><a href="#menu">Menu</a><a href="#access">Access</a><a href="#reserve">Reserve</a>
     </nav>
     <a class="logo" href="#top">LYN</a>
-    <div class="hlinks"><a href="#reserve">ネットで予約 ↗</a><a href="#reserve">LINEで相談 ↗</a></div>
+    <div class="hlinks"><a href="https://reserva.be/1129lyn" target="_blank" rel="noopener">ネットで予約 ↗</a><a href="https://lin.ee/eGLwu5S" target="_blank" rel="noopener">LINEで相談 ↗</a></div>
   </div>
 </header>
 
 <main id="top">
   <div class="hero">
-    <img src="https://images.pexels.com/photos/8128846/pexels-photo-8128846.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="">
+    <img src="img/hero.jpg" alt="">
     <div class="hero-copy">
       <h1>Your skin,<br>quietly refined.</h1>
       <p>姫路駅から歩いて通える、<br>脱毛とエステのサロン</p>
@@ -193,7 +197,7 @@ br.sp{display:none}
 
   <section id="concept">
     <div class="wrap concept">
-      <div class="ph fade"><img src="https://images.pexels.com/photos/4963824/pexels-photo-4963824.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="" loading="lazy"></div>
+      <div class="ph fade"><img src="img/concept.jpg" alt="" loading="lazy"></div>
       <div class="fade">
         <div class="label">( Concept )</div>
         <h2>肌をととのえることは、<br>自分をととのえること。</h2>
@@ -208,11 +212,11 @@ br.sp{display:none}
       <div class="three-head fade"><h2>LYNが大切にする3つのこと</h2><span class="label" style="font-size:.95rem">A comfortable place to return to.</span></div>
       <div class="three">
         <div class="item fade"><div class="dot"></div><div class="no">01</div><h3>通いやすさ</h3><p>初回はお試しの価格から</p>
-          <div class="ph"><img src="https://images.pexels.com/photos/8100733/pexels-photo-8100733.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/p01.jpg" alt="" loading="lazy"></div></div>
         <div class="item fade"><div class="dot"></div><div class="no">02</div><h3>確かな機械</h3><p>某有名サロンで使用されているものと同じ機械</p>
-          <div class="ph"><img src="https://images.pexels.com/photos/14438392/pexels-photo-14438392.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/p02.jpg" alt="" loading="lazy"></div></div>
         <div class="item fade"><div class="dot"></div><div class="no">03</div><h3>安心できる空間</h3><p>男女でフロアが分かれています</p>
-          <div class="ph"><img src="https://images.pexels.com/photos/6628520/pexels-photo-6628520.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/p03.jpg" alt="" loading="lazy"></div></div>
       </div>
     </div>
   </section>
@@ -222,11 +226,11 @@ br.sp{display:none}
       <div class="label fade">( Menu )</div>
       <div class="menu-list">
         <div class="mrow fade"><div class="cat">Hair Removal</div><div><h3>脱毛</h3><p>全身・ヒゲ・顔・VIO／6歳から受けられるキッズ脱毛</p><p>ヒゲ脱毛 お試し 3,980円（税込）</p></div><a class="btn" href="#menu">Menu →</a>
-          <div class="ph"><img src="https://images.pexels.com/photos/14438392/pexels-photo-14438392.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/m-hair.jpg" alt="" loading="lazy"></div></div>
         <div class="mrow fade"><div class="cat">Facial</div><div><h3>フェイシャル</h3><p>肌の状態に合わせたケア</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
-          <div class="ph"><img src="https://images.pexels.com/photos/6663564/pexels-photo-6663564.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/m-facial.jpg" alt="" loading="lazy"></div></div>
         <div class="mrow fade"><div class="cat">Body</div><div><h3>痩身・ボディ</h3><p>からだを整えるケア</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
-          <div class="ph"><img src="https://images.pexels.com/photos/5240663/pexels-photo-5240663.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="img/m-body.jpg" alt="" loading="lazy"></div></div>
         <div class="mrow fade"><div class="cat">Head Spa</div><div><h3>ヘッドスパ</h3><p>静かなリラクゼーション</p><p>お試し ○○円（仮）</p></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="https://images.pexels.com/photos/23349902/pexels-photo-23349902.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
       </div>
@@ -240,7 +244,7 @@ br.sp{display:none}
         <h2>都度払いでOK。<br>コースの契約やローンは<br>いりません。</h2>
         <p class="small">現金・クレジットカード・PayPay</p>
       </div>
-      <div class="ph fade"><img src="https://images.pexels.com/photos/8101148/pexels-photo-8101148.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="" loading="lazy"></div>
+      <div class="ph fade"><img src="img/payment.jpg" alt="" loading="lazy"></div>
     </div>
   </section>
 
@@ -283,6 +287,7 @@ br.sp{display:none}
     <div class="wrap">
       <div class="label fade">( Access )</div>
       <div class="access">
+        <div class="access-l">
         <dl class="fade">
           <dt>所在地</dt><dd>兵庫県姫路市本町68番地 BLD68・3階</dd>
           <dt>営業時間</dt><dd>9:00〜20:00</dd>
@@ -290,7 +295,10 @@ br.sp{display:none}
           <dt>電話番号</dt><dd><a href="tel:080-6851-1791">080-6851-1791</a></dd>
           <dt>アクセス</dt><dd>JR姫路駅から徒歩10分・山陽姫路駅から徒歩8分</dd>
           <dt>駐車場</dt><dd>近くにコインパーキングあり</dd>
+          <dt>入口の目印</dt><dd>1階に「Chapel.se jurer」と表示のあるビルの3階です</dd>
         </dl>
+        <div class="bldg fade"><img src="img/access.jpg" alt="LYNが入っているビルの外観" loading="lazy"></div>
+        </div>
         <div class="map fade">
           <iframe src="https://maps.google.com/maps?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%A7%AB%E8%B7%AF%E5%B8%82%E6%9C%AC%E7%94%BA68&z=16&output=embed" loading="lazy" title="地図"></iframe>
           <div class="card">兵庫県姫路市本町68番地 BLD68・3階<br><a href="https://maps.google.com/?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%A7%AB%E8%B7%AF%E5%B8%82%E6%9C%AC%E7%94%BA68" target="_blank" rel="noopener">Map →</a></div>
@@ -300,11 +308,11 @@ br.sp{display:none}
   </section>
 
   <section id="reserve" class="reserve">
-    <img src="https://images.pexels.com/photos/8145823/pexels-photo-8145823.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="" loading="lazy">
+    <img src="img/reserve.jpg" alt="" loading="lazy">
     <div class="in fade">
       <div class="label" style="color:#4d4842">( Reserve )</div>
       <h2>自分をととのえる、<br class="sp">静かな時間を。</h2>
-      <div class="btns"><a class="btn" href="#reserve">ネットで予約 →</a><a class="btn" href="#reserve">LINEで相談 →</a></div>
+      <div class="btns"><a class="btn" href="https://reserva.be/1129lyn" target="_blank" rel="noopener">ネットで予約 →</a><a class="btn" href="https://lin.ee/eGLwu5S" target="_blank" rel="noopener">LINEで相談 →</a></div>
     </div>
   </section>
 </main>
@@ -319,7 +327,7 @@ br.sp{display:none}
   </div>
 </footer>
 
-<div class="fixbar"><a href="#reserve">ネットで予約</a><a href="#reserve">LINEで相談</a></div>
+<div class="fixbar"><a href="https://reserva.be/1129lyn" target="_blank" rel="noopener">ネットで予約</a><a href="https://lin.ee/eGLwu5S" target="_blank" rel="noopener">LINEで相談</a></div>
 
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
