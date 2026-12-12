@@ -83,6 +83,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 .price b{font-weight:500;font-size:.98rem;color:var(--ink,#3a3632)}
 .hero .trial{margin-top:18px;display:inline-block;font-size:.86rem;letter-spacing:.12em;color:#3a3632;border-top:1px solid #3a3632;border-bottom:1px solid #3a3632;padding:8px 2px}
 .hero .trial b{font-weight:500;font-size:1.05rem}
+.hero .rate{display:block;width:max-content;margin-top:14px;font-size:.84rem;letter-spacing:.12em;color:#3a3632}
+.hero .rate b{font-weight:500;font-size:1.05rem}
 
 /* Payment */
 .pay{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,100px);align-items:center}
@@ -92,6 +94,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(238,235,229,.94);backdro
 /* Voice */
 .voice{background:var(--bg2)}
 .voice-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px}
+.voice-head .small{font-size:.95rem;letter-spacing:.12em}
+.voice-head .score{font-family:var(--en);font-size:2.2rem;font-weight:300;margin:0 .1em;color:#3a3632}
+.voice-head .stars,.hero .rate .stars{color:#b08d57;letter-spacing:.08em}
 .vlist{margin-top:48px;border-top:1px solid var(--line)}
 .vlist li{list-style:none;display:grid;grid-template-columns:80px 1fr;padding:30px 0;border-bottom:1px solid var(--line);font-size:.88rem}
 .vlist li::before{content:"\201C";font-family:var(--en);font-size:2rem;line-height:1;color:var(--sub)}
@@ -166,6 +171,7 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.68s}
 .hero-copy p{animation:fadeUp 1.2s ease .95s both}
 .hero-copy .trial{animation:fadeUp 1.2s ease 1.15s both}
+.hero-copy .rate{animation:fadeUp 1.2s ease 1.25s both}
 .hero .vert{animation:fadeUp 1.2s ease 1.3s both}
 .cue{position:absolute;left:50%;bottom:26px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--en);font-size:.72rem;letter-spacing:.3em;color:#5d5850;animation:fadeUp 1.2s ease 1.6s both}
 .cue::after{content:"";width:1px;height:46px;background:#5d5850;animation:cue 2.2s cubic-bezier(.7,0,.3,1) infinite}
@@ -222,7 +228,7 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
 <body>
 
 <div class="progress" aria-hidden="true"></div>
-<div class="draft">これはホームページの見本（G案）です。ヘッドスパの写真とお客様の声は仮のものです。料金は、ミニモに載っている初回の金額です。</div>
+<div class="draft">これはホームページの見本（G案）です。ヘッドスパの写真（無料の写真素材）とお客様の声は仮のものです。料金は、ミニモに載っている初回の金額です。</div>
 
 <header>
   <div class="wrap head">
@@ -241,6 +247,7 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
       <h1><span class="ln"><span>Your skin,</span></span><span class="ln"><span>quietly refined.</span></span></h1>
       <p>姫路駅から歩いて通える、<br>脱毛とエステのサロン</p>
       <a class="trial" href="#menu">初回 ヒゲ脱毛 <b>3,980円</b>／全身脱毛 <b>6,980円</b>〜</a>
+      <a class="rate" href="#voice"><span class="stars">★★★★★</span> Googleの口コミ <b>5.0</b>（106件）</a>
     </div>
     <div class="vert">HIMEJI / BEAUTY SALON</div>
     <div class="cue" aria-hidden="true">Scroll</div>
@@ -259,6 +266,17 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
     </div>
   </section>
 
+  <section class="voice" id="voice">
+    <div class="wrap">
+      <div class="voice-head fade"><div class="label">( Voice )</div><span class="small"><span class="stars">★★★★★</span> Googleの口コミ <span class="score" data-to="5.0" data-dec="1">5.0</span><span style="white-space:nowrap">（<span data-to="106" data-dec="0">106</span>件）</span></span></div>
+      <ul class="vlist">
+        <li class="fade">姫路駅から近くて便利だし、ちゃんと効果もありました！</li>
+        <li class="fade">スタッフさんも気さくに話してくれるので、男でも変に気を使わず通えてます。</li>
+        <li class="fade">他のサロンに比べて、コスパも良くスタッフの対応も良かった</li>
+      </ul>
+    </div>
+  </section>
+
   <section style="padding-top:0">
     <div class="wrap">
       <div class="three-head fade"><h2>LYNが大切にする3つのこと</h2><span class="label" style="font-size:.95rem">A comfortable place to return to.</span></div>
@@ -267,7 +285,7 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
           <div class="ph"><img src="img/p01.jpg" alt="" loading="lazy"></div></div>
         <div class="item fade"><div class="dot"></div><div class="no">02</div><h3>確かな機械</h3><p>某有名サロンで使用されているものと同じ機械</p>
           <div class="ph"><img src="img/p02.jpg" alt="" loading="lazy"></div></div>
-        <div class="item fade"><div class="dot"></div><div class="no">03</div><h3>安心できる空間</h3><p>男女でフロアが分かれています</p>
+        <div class="item fade"><div class="dot"></div><div class="no">03</div><h3>安心できる空間</h3><p>男性も女性も、気兼ねなく通えます</p>
           <div class="ph"><img src="img/p03.jpg" alt="" loading="lazy"></div></div>
       </div>
     </div>
@@ -284,7 +302,7 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
         <div class="mrow fade"><div class="cat">Body</div><div><h3>痩身・ボディ</h3><p>からだを整えるケア</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>ボディ引き締め（お腹・脚）</span><span><s>14,980円</s> → <b>7,980円</b></span></li><li><span>痩身エステ（ブライダル）</span><span><b>9,800円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
           <div class="ph"><img src="img/m-body.jpg" alt="" loading="lazy"></div></div>
         <div class="mrow fade"><div class="cat">Head Spa</div><div><h3>ヘッドスパ</h3><p>静かなリラクゼーション</p><ul class="price"><li class="ph-h">はじめての方（初回限定・税込）</li><li><span>ドライヘッドマッサージ</span><span><b>3,300円</b></span></li></ul></div><a class="btn" href="#menu">Menu →</a>
-          <div class="ph"><img src="https://images.pexels.com/photos/23349902/pexels-photo-23349902.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
+          <div class="ph"><img src="https://images.pexels.com/photos/23349908/pexels-photo-23349908.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div></div>
       </div>
     </div>
   </section>
@@ -293,23 +311,13 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
     <div class="wrap pay">
       <div class="fade" style="padding-left:clamp(0px,3vw,56px)">
         <div class="label">( Payment )</div>
-        <h2>都度払いでOK。<br>コースの契約やローンは<br>いりません。</h2>
-        <p class="small">現金・クレジットカード・PayPay</p>
+        <h2>都度払いでOK。<br>1回ごとのお支払いで<br>通えます。</h2>
+        <p class="small">ご希望の方には、コースやローンもご用意しています。<br>現金・クレジットカード・PayPay</p>
       </div>
       <div class="ph fade"><img src="img/payment.jpg" alt="" loading="lazy"></div>
     </div>
   </section>
 
-  <section class="voice">
-    <div class="wrap">
-      <div class="voice-head fade"><div class="label">( Voice )</div><span class="small">Googleの口コミ <span data-to="5.0" data-dec="1">5.0</span>（<span data-to="106" data-dec="0">106</span>件）</span></div>
-      <ul class="vlist">
-        <li class="fade">姫路駅から近くて便利だし、ちゃんと効果もありました！</li>
-        <li class="fade">スタッフさんも気さくに話してくれるので、男でも変に気を使わず通えてます。</li>
-        <li class="fade">他のサロンに比べて、コスパも良くスタッフの対応も良かった</li>
-      </ul>
-    </div>
-  </section>
 
   <section>
     <div class="wrap">
@@ -327,9 +335,9 @@ header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(60,55,50,.06)}
       <div class="label fade">( Q&amp;A )</div>
       <div class="qa fade">
         <details><summary>痛みは？</summary><div class="ans">痛みの少ない業務用の脱毛機を使っています。感じ方には個人差がありますので、気になる方はカウンセリングでご相談ください。</div></details>
-        <details><summary>男性も通える？</summary><div class="ans">はい。男性のお客様にも多く通っていただいています。男女でフロアが分かれているので、どなたも気兼ねなくお越しいただけます。</div></details>
+        <details><summary>男性も通える？</summary><div class="ans">はい。男性のお客様にも多く通っていただいています。男女どちらの方も、気兼ねなくお越しください。</div></details>
         <details><summary>子どもも受けられる？</summary><div class="ans">6歳から受けられるキッズ脱毛があります。詳しくはカウンセリングでご案内します。</div></details>
-        <details><summary>支払い方法は？</summary><div class="ans">1回ごとのお支払い（都度払い）です。コースの契約やローンはありません。現金・クレジットカード・PayPayがご利用いただけます。</div></details>
+        <details><summary>支払い方法は？</summary><div class="ans">1回ごとのお支払い（都度払い）で通えます。ご希望の方には、コースやローンもご用意しています。現金・クレジットカード・PayPayがご利用いただけます。</div></details>
         <details><summary>駐車場は？</summary><div class="ans">専用の駐車場はありません。近くのコインパーキングをご利用ください。</div></details>
       </div>
     </div>
